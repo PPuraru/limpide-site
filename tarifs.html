@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limpide</title>
+<meta name="description" content="Limpide, syndic de copropriété au Luxembourg : prix fixe, zéro commission sur les travaux, appels d'offres ouverts et application transparente.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="price">
+<main>
+<section class="phead"><div class="wrap"><h1 data-i18n="t.title"></h1><p class="lead" data-i18n="t.lead"></p></div></section>
+<section class="band"><div class="wrap price">
+  <div>
+    <div class="big">18 € <small data-i18n="t.unit"></small></div>
+    <p class="soft" style="margin-top:12px" data-i18n="t.lot"></p>
+    <h3 style="margin-top:28px" data-i18n="t.g.title"></h3>
+    <table class="tbl"><tbody>
+      <tr><th scope="row" data-i18n="t.g1"></th><td class="us" style="text-align:right;white-space:nowrap">18 € <span class="soft" data-i18n="t.per"></span></td></tr>
+      <tr><th scope="row" data-i18n="t.g2"></th><td class="us" style="text-align:right;white-space:nowrap">12 € <span class="soft" data-i18n="t.per"></span></td></tr>
+      <tr><th scope="row" data-i18n="t.g3"></th><td class="us" style="text-align:right;white-space:nowrap">90 € <span class="soft" data-i18n="t.permin"></span></td></tr>
+    </tbody></table>
+    <h3 style="margin-top:28px" data-i18n="t.inc.title"></h3>
+    <ul class="ticks"><li data-i18n="t.i1"></li><li data-i18n="t.i2"></li><li data-i18n="t.i3"></li><li data-i18n="t.i4"></li><li data-i18n="t.i5"></li><li data-i18n="t.i6"></li></ul>
+  </div>
+  <div class="card calc">
+    <h2 style="font-size:26px" data-i18n="t.calc.title"></h2>
+    <label for="lots" data-i18n="t.calc.label"></label>
+    <input id="lots" type="number" min="1" max="500" value="8" inputmode="numeric">
+    <input id="lots-range" type="range" min="1" max="60" value="8" aria-labelledby="lots">
+    <div class="out" aria-live="polite">
+      <div><b id="o1"></b><span data-i18n="t.o1"></span></div>
+      <div><b id="o2"></b><span data-i18n="t.o2"></span></div>
+      <div><b id="o3"></b><span data-i18n="t.o3"></span></div>
+      <div><b id="o4"></b><span data-i18n="t.o4"></span></div>
+    </div>
+  </div>
+</div></section>
+<section class="band tint"><div class="wrap grid">
+  <div class="card"><h3 data-i18n="t.ex.title"></h3><p data-i18n="t.ex.lead"></p></div>
+  <div class="card"><h3 data-i18n="t.works.title"></h3><p data-i18n="t.works.lead"></p></div>
+</div></section>
+<section class="band"><div class="wrap" style="text-align:center">
+  <div class="btns" style="justify-content:center;margin:0"><a class="btn primary" href="contact.html" data-i18n="cta.offer"></a></div>
+</div></section>
+</main>
+<script src="assets/i18n.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

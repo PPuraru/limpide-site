@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limpide</title>
+<meta name="description" content="Limpide, syndic de copropriété au Luxembourg : prix fixe, zéro commission sur les travaux, appels d'offres ouverts et application transparente.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="contact">
+<main>
+<section class="phead"><div class="wrap"><h1 data-i18n="c.title"></h1><p class="lead" data-i18n="c.lead"></p></div></section>
+<section class="band"><div class="wrap split" style="align-items:start">
+  <form class="form card" id="contact-form">
+    <label><span data-i18n="c.name"></span><input name="name" autocomplete="name" required></label>
+    <div class="two">
+      <label><span data-i18n="c.email"></span><input name="email" type="email" autocomplete="email" required></label>
+      <label><span data-i18n="c.phone"></span><input name="phone" type="tel" autocomplete="tel"></label>
+    </div>
+    <div class="two">
+      <label><span data-i18n="c.town"></span><input name="town"></label>
+      <label><span data-i18n="c.lots"></span><input name="lots" type="number" min="1" inputmode="numeric"></label>
+    </div>
+    <label><span data-i18n="c.role"></span><select name="role"><option data-i18n="c.r1"></option><option data-i18n="c.r2"></option><option data-i18n="c.r3"></option></select></label>
+    <label><span data-i18n="c.msg"></span><textarea name="msg"></textarea></label>
+    <label class="chk"><input type="checkbox" required><span data-i18n="c.consent"></span></label>
+    <div><button class="btn primary" type="submit" data-i18n="c.send"></button></div>
+    <p class="notice" id="sent" tabindex="-1" role="status" data-i18n="c.sent"></p>
+  </form>
+  <div>
+    <h2 style="font-size:26px" data-i18n="c.direct"></h2>
+    <ul class="contact-list">
+      <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><div data-i18n="addr"></div></li>
+      <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></div><div>+352 00 00 00 00<br><span class="soft" data-i18n="hours"></span></div></li>
+      <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg></div><div>contact@limpide.lu</div></li>
+    </ul>
+  </div>
+</div></section>
+</main>
+<script src="assets/i18n.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
